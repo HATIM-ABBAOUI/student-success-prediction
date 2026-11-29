@@ -20,3 +20,7 @@ academique des etudiants.
 - Nettoyage des valeurs manquantes.             → Ex 9: check_missing_values, clean_data
 - Entrainement d'un modele de classification.   → Ex 12: train.py
 - Prediction de la reussite d'un etudiant.      → predict.py
+## Execution
+- Installer les dependances : pip install -r requirements.txt
+- Entrainer le modele : python src/train.py
+- Lancer les tests : pytest tests/
