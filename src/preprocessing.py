@@ -19,3 +19,6 @@ def check_missing_values(data):
 def clean_data(data): 
     """Supprimer les lignes contenant des valeurs manquantes.""" 
     return data.dropna() 
+def remove_duplicates(data):
+    """Supprimer les lignes en double."""
+    return data.drop_duplicates()
