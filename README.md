@@ -15,3 +15,8 @@ academique des etudiants.
 - Pandas 
 - Scikit-learn 
 - Git et GitHub 
+## Fonctionnalites prevues
+- Chargement et exploration des donnees.        → Ex 9: load_data, explore_data
+- Nettoyage des valeurs manquantes.             → Ex 9: check_missing_values, clean_data
+- Entrainement d'un modele de classification.   → Ex 12: train.py
+- Prediction de la reussite d'un etudiant.      → predict.py
